@@ -9,4 +9,6 @@
 ### 4.navcat下载  
    http://soft.macx.cn/soft3857.htm  
 ### 5.jdk  
-   http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+   http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html  
+###6.redis  
+  https://www.jianshu.com/p/af33284aa57a
